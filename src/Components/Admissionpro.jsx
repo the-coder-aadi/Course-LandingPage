@@ -7,21 +7,21 @@ const AdmissionProcess = () => {
       stepNumber: 1,
       title: "Submit Application",
       description: "Complete application form to showcase your motivation and goals",
-      image: "https://cdn.masaischool.com/masai-website/Rectangle34624410_ezgif_com_png_to_webp_converter_8fb5845ed6.webp",
+      image: "https://img.magnific.com/free-photo/hipster-afro-american-guy-with-book-copybook-listening-music-headphones-drinking-coffee-while-sitting-cozy-restaurant-education-concept_273609-7453.jpg?semt=ais_hybrid&w=740&q=80",
       icon: <FileText className="w-5 h-5 text-[#5D5FEF]" />
     },
     {
       stepNumber: 2,
       title: "Complete Selection and Enrolment Session",
       description: "Only shortlisted users can go through this session",
-      image: "https://cdn.masaischool.com/masai-website/Rectangle34624409_ezgif_com_png_to_webp_converter_57812e1d06.webp",
+      image: "https://img.magnific.com/free-photo/happy-college-students-communicating-with-their-professor-hallway_637285-9249.jpg?semt=ais_hybrid&w=740&q=80",
       icon: <MessageSquare className="w-5 h-5 text-[#5D5FEF]" />
     },
     {
       stepNumber: 3,
       title: "Start Learning",
       description: "Learn from India's top educators and stand out from the crowd",
-      image: "https://cdn.masaischool.com/masai-website/Rectangle346244091_ezgif_com_png_to_webp_converter_5ce73dd5c6.webp",
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5cJqe4nK24AGaq-LO2MFdBI8GKKS1ep8M-sTLg0d2XA&s=10",
       icon: <BookOpen className="w-5 h-5 text-[#5D5FEF]" />
     }
   ];

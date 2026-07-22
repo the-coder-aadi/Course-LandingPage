@@ -58,14 +58,14 @@ const CourseSections = () => {
   // 3. Projects
   const projects = [
     {
-      logo: "https://cdn.masaischool.com/general/image_195.png-1778682241933-1778682242333.png",
+      logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDzgbIHnuuFkba8J843S63ysqJA47SeeUOL1JYaI3Tnw&s",
       title: "Product-Image Classifier (CNN)",
       description: "Flipkart's catalog team wants to auto-categorise product images into Apparel, Electronics, and Home. You train a small CNN on a public Indian e-commerce image dataset using free Colab GPU, push validation accuracy past 85%, and produce a confusion-matrix breakdown that names exactly which category pairs the model still fumbles — and why.",
       tags: ["Computer vision", "TensorFlow / PyTorch", "CNN architecture", "Colab GPU", "Confusion-matrix analysis"],
       output: "Trained classifier with documented confusion patterns the catalog team can route to manual review."
     },
     {
-      logo: "https://cdn.masaischool.com/general/image_196.png-1778682242437-1778682242619.png",
+      logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuKdJ1fR6WRW70mKKuhB6xzus4_lpsRREB9XSpmEeqdA&s",
       title: "Customer-Churn Predictor & API",
       description: "Build a churn-prediction model for a D2C customer dataset. Engineer RFM features (recency, frequency, monetary), train a gradient-boosting classifier, deploy as a FastAPI endpoint, and write the model card — including the ethical considerations around retention targeting that any real product team will probe in your interview.",
       tags: ["XGBoost", "RFM feature engineering", "FastAPI deployment", "Model card", "Ethical framing"],
@@ -93,7 +93,7 @@ const CourseSections = () => {
 
  <div className="flex justify-center lg:justify-end">
   <img 
-    src="https://cdn.masaischool.com/masai-website/Rectangle34624412_ezgif_com_png_to_webp_converter_056f24e233.webp" 
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcC5B5oyA9SS0Iy7X2rakD6BN8OFIx8NgX_EEWqLWvjA&s=10" 
     alt="Students Learning" 
     className="rounded-2xl w-full max-w-lg lg:max-w-xl h-40 sm:h-80"
   />

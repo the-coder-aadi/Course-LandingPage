@@ -53,7 +53,7 @@ const WhyChooseSection = () => {
           <div className="w-full lg:w-1/2 lg:order-1 flex justify-center">
  
             <img 
-              src="https://cdn.masaischool.com/masai-website/Frame17074871921_ezgif_com_png_to_webp_converter_8ebe1591c3.webp" 
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpV9WLlUl6F0Tay9oK50qqz0-Rpid_VEMeYWSiiubMcg&s=10" 
               alt="Certificate Dummy Placeholder" 
               className="w-full h-auto object-cover" // Image styling for aspect ratio
             />

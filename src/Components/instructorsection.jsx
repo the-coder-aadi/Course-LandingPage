@@ -17,7 +17,7 @@ const InstructorSection = () => {
       id: 1,
       name: "Dr. Surya Prakash",
       role: "Professor, Department of Computer Science & Engineering, IIT Indore",
-      image: "https://cdn.masaischool.com/masai-website/Rectangle346243821_ezgif_com_png_to_webp_converter_e295c8dfb9.webp",
+      image: "https://media.licdn.com/dms/image/v2/C4D03AQFd_7ep3sPePQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516936640045?e=1786579200&v=beta&t=nRRKP7DAvC3NotWeaigJ_M0Sm3XYDxUHQF6y1TM9y1A",
       shortDesc: "Prof. Surya Prakash is a distinguished academic with over 12 years of experience in teaching and research, dedicated to nurturing some of the brightest young minds in computer science. He has been an...",
       fullDesc: "Prof. Surya Prakash is a distinguished academic with over 12 years of experience in teaching and research, dedicated to nurturing some of the brightest young minds in computer science. He has published numerous research papers in top-tier international journals and conferences.",
       linkedin: "https://www.linkedin.com/in/dr-surya-prakash-5ba31121/"
@@ -26,7 +26,7 @@ const InstructorSection = () => {
       id: 2,
       name: "Nikhil Sanghi",
       role: "Data Scientist, Synthesis Labs",
-      image: "https://cdn.masaischool.com/attachments/Nikhil%20sanghi.jpeg-1771570392109.jpeg",
+      image: "https://media.licdn.com/dms/image/v2/C4E03AQFYa161SFJtfw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1618925548520?e=1786579200&v=beta&t=2SCm_6DkGRE0Od9T0m_TNsJuj4jM0S7SI6fVyJGqBeY",
       shortDesc: "Nikhil's work focuses on advancing excellence in Data Science and Machine Learning, driving impactful research and industry-oriented applications. He has built and deployed LLM-based solutions, includ...",
       fullDesc: "Nikhil's work focuses on advancing excellence in Data Science and Machine Learning, driving impactful research and industry-oriented applications. He has built and deployed LLM-based solutions, including mock interview chatbots and internal QA systems, while previously co-founding NLP-driven platforms. He is Certified Google Professional ML Engineer and TensorFlow Developer with deep expertise in cloud and scalable ML systems.",
       linkedin: "https://www.linkedin.com/in/nikhil-sanghi-8a8606a5/"
